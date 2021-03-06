@@ -1,2 +1,1 @@
-Welcome to the K4-html wiki!
-Tìm cái gì? Nhập lẹ....
+Đinh Lễ về rồi, KAITO cap kèo đi chứ
